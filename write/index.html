@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다온간병인협회 | 간편 신청</title>
+<meta name="description" content="다온간병인협회 간병인 등록, 환자 등록, 간병일지 작성을 한 화면에서.">
+<style>
+  :root{
+    --navy:#12354d;
+    --teal:#0f7f7a;
+    --teal-dark:#0a5f5b;
+    --paper:#f5f8f9;
+    --line:#dbe6e8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","맑은 고딕","Malgun Gothic",sans-serif;
+    background:var(--paper);
+    color:var(--navy);
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{
+    max-width:560px;
+    margin:0 auto;
+    padding:28px 20px 40px;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:18px;
+  }
+  .brand-mark{
+    width:44px;height:44px;border-radius:12px;
+    background:var(--teal);
+    color:#fff;font-weight:800;font-size:20px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .brand-name{font-size:19px;font-weight:800;letter-spacing:-.5px;}
+  .brand-sub{font-size:13px;color:#5b7684;margin-top:2px;}
+  h1{
+    font-size:27px;
+    line-height:1.35;
+    letter-spacing:-1px;
+    margin:22px 0 6px;
+  }
+  .lead{
+    font-size:16px;
+    color:#4a6572;
+    line-height:1.5;
+    margin-bottom:22px;
+  }
+  .card{
+    display:block;
+    background:#fff;
+    border:2px solid var(--line);
+    border-radius:18px;
+    padding:22px 20px;
+    margin-bottom:14px;
+    text-decoration:none;
+    color:var(--navy);
+    box-shadow:0 2px 0 rgba(18,53,77,.04);
+  }
+  .card:active{transform:translateY(1px);}
+  .card.primary{
+    background:var(--teal);
+    border-color:var(--teal);
+    color:#fff;
+  }
+  .card .tag{
+    display:inline-block;
+    font-size:13px;
+    font-weight:700;
+    padding:4px 10px;
+    border-radius:999px;
+    background:#e7f3f3;
+    color:var(--teal-dark);
+    margin-bottom:10px;
+  }
+  .card.primary .tag{background:rgba(255,255,255,.22);color:#fff;}
+  .card .title{
+    font-size:24px;
+    font-weight:800;
+    letter-spacing:-.7px;
+    margin-bottom:6px;
+  }
+  .card .desc{
+    font-size:15px;
+    line-height:1.45;
+    color:#5b7684;
+  }
+  .card.primary .desc{color:rgba(255,255,255,.9);}
+  .card .arrow{
+    float:right;
+    font-size:24px;
+    line-height:1;
+    margin-top:-38px;
+    opacity:.55;
+  }
+  .help{
+    margin-top:26px;
+    background:#fff;
+    border-radius:18px;
+    padding:20px;
+    border:1px solid var(--line);
+  }
+  .help h2{font-size:17px;margin-bottom:8px;}
+  .help p{font-size:15px;line-height:1.6;color:#4a6572;}
+  .help a.call{
+    display:block;
+    margin-top:14px;
+    text-align:center;
+    padding:16px;
+    border-radius:14px;
+    background:var(--navy);
+    color:#fff;
+    font-size:19px;
+    font-weight:800;
+    text-decoration:none;
+  }
+  .foot{
+    margin-top:22px;
+    font-size:12.5px;
+    line-height:1.7;
+    color:#7b939e;
+    text-align:center;
+  }
+  .foot a{color:#7b939e;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand">
+    <div class="brand-mark">다온</div>
+    <div>
+      <div class="brand-name">다온간병인협회</div>
+      <div class="brand-sub">간편 신청 · 한 곳에서</div>
+    </div>
+  </div>
+
+  <h1>어떤 일을 하시나요?</h1>
+  <p class="lead">아래에서 맞는 것을 눌러 주세요. 3분이면 끝납니다.</p>
+
+  <a class="card primary" href="https://docs.google.com/forms/d/e/1FAIpQLSeKs0kDeq6QfbplQkZQoxB0AvOLaPQIS2_jo9zorMD9Wnlu-A/viewform" target="_blank" rel="noopener">
+    <span class="tag">매일 쓰는 것</span>
+    <div class="title">간병일지 작성</div>
+    <div class="desc">오늘 간병한 시간과 내용을 적어 주세요</div>
+    <span class="arrow">></span>
+  </a>
+
+  <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLSczL_5mWVJS5RVKIzLzYVvIx9STnjmoT1DhknJ0UIeV7I9m0w/viewform" target="_blank" rel="noopener">
+    <span class="tag">처음 한 번</span>
+    <div class="title">간병인 등록</div>
+    <div class="desc">일감을 받으실 간병인 선생님 등록서</div>
+    <span class="arrow">></span>
+  </a>
+
+  <a class="card" href="https://docs.google.com/forms/d/e/1FAIpQLScoeCqUbi6FYY25XyIFXP_mArR0gKD6eNSJxO7zRSSJJTYYXg/viewform" target="_blank" rel="noopener">
+    <span class="tag">환자분 건</span>
+    <div class="title">환자 등록</div>
+    <div class="desc">간병을 시작할 환자분 정보를 적어 주세요</div>
+    <span class="arrow">></span>
+  </a>
+
+  <div class="help">
+    <h2>잘 안 되시면 전화 주세요</h2>
+    <p>화면이 어려우시거나 급하시면 바로 전화 주시면 안내해 드립니다.</p>
+    <a class="call" href="tel:01086550896">010-8655-0896</a>
+  </div>
+
+  <div class="foot">
+    다온간병인협회 · 대표 고민주<br>
+    광주광역시 서구 상무대로 981, 4층<br>
+    유료직업소개사업 등록 제2026-3600231-14-5-00004호
+  </div>
+
+</div>
+</body>
+</html>
